@@ -26,27 +26,6 @@ day-065-visoraa/
 ```
 
 
----
-
-## 📱 Responsive Experience
-
-VISORAA is designed to provide a seamless browsing experience across multiple screen sizes.
-
-- Desktop – Immersive layouts and interactive visual elements.
-- Tablet – Adaptable layouts and optimized navigation.
-- Mobile – Responsive components and touch-friendly interactions.
-
----
-
-## 🎯 Project Goal
-
-The goal of VISORAA is to create a visually striking digital experience that demonstrates modern frontend development, creative interaction design, responsive layouts, and premium web aesthetics.
-
----
-
-## 👨‍💻 Development
-
-This project is part of the **100 Days of Web Development** challenge, showcasing continuous learning, creativity, and practical frontend development skills.
 
 ---
 
