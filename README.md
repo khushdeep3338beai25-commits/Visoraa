@@ -5,14 +5,6 @@ VISORAA is a modern creative digital experience that blends innovation, immersiv
 
 ---
 
-## 🛠️ Technologies Used
-
-- **HTML5** – Website structure
-- **CSS3** – Styling, layouts, and animations
-- **JavaScript** – Interactive functionality
-- **React** – Component-based UI development
-- **Vite** – Fast development and build tooling
-- **Lucide React** – Modern icon library
 
 ---
 
