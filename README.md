@@ -48,23 +48,6 @@ Every element is designed with attention to detail — from the overall layout a
 | Vite | Development server and build tooling |
 | Lucide React | Modern iconography |
 
-## 📂 Project Structure
-
-```text
-day-065-visoraa/
-│
-├── public/
-│
-├── src/
-│   ├── main.jsx
-│   └── styles.css
-│
-├── index.html
-├── package.json
-├── package-lock.json
-└── README.md
-```
-
 ## 🚀 Getting Started
 
 Follow these steps to run VISORAA locally.
